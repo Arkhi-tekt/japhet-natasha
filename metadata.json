@@ -1,0 +1,6 @@
+{
+  "name": "Japhet & Natasha Wedding Invitation",
+  "description": "Shareable and downloadable wedding invitation for Japhet Hanabuluba and Natasha Mambo — Sunday, 03 January 2027 at Unique Events, Chalala, Lusaka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
